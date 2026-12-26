@@ -15,36 +15,45 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
+
 const siteTitle = "Mohammadreza Mirshekar | AI Engineer";
 
 const siteDescription =
   "Mohammadreza Mirshekar is an AI Engineer focused on Artificial Intelligence, Machine Learning, AI Agents, and intelligent software engineering. Explore his projects and technical work.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app"
-  ),
+  metadataBase: new URL(siteUrl),
+
   title: {
     default: siteTitle,
     template: "%s | Mohammadreza Mirshekar",
   },
+
   description: siteDescription,
+
   applicationName: "Mohammadreza Mirshekar Portfolio",
+
   authors: [{ name: "Mohammadreza Mirshekar" }],
+
   creator: "Mohammadreza Mirshekar",
   publisher: "Mohammadreza Mirshekar",
+
   keywords: [
     "Mohammadreza Mirshekar",
     "محمدرضا میرشکار",
     "مهندس هوش مصنوعی",
     "برنامه نویس پایتون",
     "آموزش پایتون",
+    "انجام پروژه پایتون",
+    "انجام پروژه هوش مصنوعی",
     "Artificial Intelligence",
     "Machine Learning",
     "Deep Learning",
     "AI Agents",
     "Python Developer",
   ],
+
   robots: {
     index: true,
     follow: true,
@@ -56,6 +65,7 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+
   openGraph: {
     title: siteTitle,
     description: siteDescription,
@@ -63,8 +73,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     alternateLocale: ["fa_IR"],
     type: "website",
-    url: "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app",
+    url: siteUrl,
   },
+
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
