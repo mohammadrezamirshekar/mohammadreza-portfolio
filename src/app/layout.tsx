@@ -25,25 +25,20 @@ const siteDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-
   title: {
     default: siteTitle,
     template: "%s | Mohammadreza Mirshekar",
   },
-
   description: siteDescription,
   applicationName: "Mohammadreza Mirshekar Portfolio",
-
   authors: [
     {
       name: "Mohammadreza Mirshekar",
       url: siteUrl,
     },
   ],
-
   creator: "Mohammadreza Mirshekar",
   publisher: "Mohammadreza Mirshekar",
-
   keywords: [
     "Mohammadreza Mirshekar",
     "محمدرضا میرشکار",
@@ -67,13 +62,10 @@ export const metadata: Metadata = {
     "Next.js",
     "Software Engineering",
   ],
-
   category: "technology",
-
   alternates: {
     canonical: "/",
   },
-
   robots: {
     index: true,
     follow: true,
@@ -85,7 +77,6 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-
   openGraph: {
     title: siteTitle,
     description: siteDescription,
@@ -95,13 +86,11 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
   },
-
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
   },
-
   formatDetection: {
     email: false,
     address: false,
@@ -133,6 +122,7 @@ const personSchema = {
   ],
   sameAs: [
     "https://github.com/mohammadrezamirshekar",
+    "https://www.linkedin.com/in/mohammadreza-mirshekar-7a4068324/",
     "https://www.instagram.com/mamareza.ai/",
     "https://t.me/mhmmdrza_ml",
   ],
