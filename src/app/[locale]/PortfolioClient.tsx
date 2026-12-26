@@ -32,14 +32,21 @@ const content = {
     engineering: "Engineering",
     intelligence: "Intelligence.",
     about1:
-      "I'm Mohammadreza Mirshekar, an AI Engineer focused on artificial intelligence, machine learning and intelligent software development. I enjoy exploring complex problems and turning ideas into practical, technology-driven solutions.",
+      "I'm Mohammadreza Mirshekar, a Computer Engineering graduate from Islamic Azad University, Zahedan Branch, focused on Python programming, Machine Learning and Artificial Intelligence. I began my focused journey in AI in 2024 through a hands-on, project-based program at the Zahedan Science and Technology Park. Since then, I have continued learning, researching and building practical software projects.",
     about2:
-      "My work combines experimentation, machine learning research and software engineering. I've developed projects in autonomous AI agents, financial market analysis and machine learning search systems, with an emphasis on building reliable, measurable and well-engineered solutions.",
+      "Alongside my technical work, I enjoy teaching and sharing knowledge. I have one year of Python teaching experience, including private tutoring and delivering a complete beginner-level Python course at FanCode, the Zahedan Science and Technology Park, where learners completed a final project. I also hold Python and Machine Learning certificates from Iran University of Science and Technology. I currently work remotely as a freelancer, helping learners and clients with Python education, Python development and Machine Learning projects. My long-term goals are to build an independent technology business and pursue international opportunities with leading technology companies.",
     expertise: "EXPLORE MY EXPERTISE",
     aboutHighlights: [
-      { label: "CORE FOCUS", value: "Applied AI & intelligent systems", number: "01" },
-      { label: "WORKING STYLE", value: "Research · Experiment · Engineer", number: "02" },
-      { label: "ENGINEERING GOAL", value: "Reliable, measurable solutions", number: "03" },
+      { label: "CORE FOCUS", value: "Python · Machine Learning · AI", number: "01" },
+      { label: "WORKING STYLE", value: "Research · Build · Teach", number: "02" },
+      { label: "WORK MODE", value: "Freelance · Remote", number: "03" },
+    ],
+    aboutDetailsLabel: "EDUCATION & EXPERIENCE",
+    aboutDetails: [
+      { label: "EDUCATION", value: "B.Sc. in Computer Engineering · Islamic Azad University, Zahedan Branch", number: "01" },
+      { label: "CERTIFICATES", value: "Python Programming & Machine Learning · Iran University of Science and Technology", number: "02" },
+      { label: "AI TRAINING", value: "Project-based Artificial Intelligence program · Zahedan Science and Technology Park · 2024", number: "03" },
+      { label: "TEACHING", value: "Private Python tutoring and beginner Python course delivery at FanCode, including a final project", number: "04" },
     ],
     projectLabel: "SELECTED ENGINEERING WORK",
     projectTitle: "Projects &",
@@ -245,14 +252,21 @@ const content = {
     engineering: "مهندسی",
     intelligence: "هوشمندی.",
     about1:
-      "من محمدرضا میرشکار، مهندس هوش مصنوعی با تمرکز بر هوش مصنوعی، یادگیری ماشین و توسعه نرم‌افزارهای هوشمند هستم. به حل مسائل پیچیده و تبدیل ایده‌ها به راهکارهای کاربردی و مبتنی بر فناوری علاقه دارم.",
+      "من محمدرضا میرشکار هستم؛ دانش‌آموخته مهندسی کامپیوتر از دانشگاه آزاد اسلامی واحد زاهدان و فعال در حوزه برنامه‌نویسی پایتون، یادگیری ماشین و هوش مصنوعی. مسیر تخصصی من در هوش مصنوعی از سال ۱۴۰۳ و با شرکت در یک دوره جامع و پروژه‌محور در پارک علم و فناوری زاهدان آغاز شد. از آن زمان تاکنون، یادگیری مستمر، پژوهش و اجرای پروژه‌های عملی را در مسیر حرفه‌ای خود دنبال کرده‌ام.",
     about2:
-      "فعالیت‌های من ترکیبی از آزمایش، پژوهش در یادگیری ماشین و مهندسی نرم‌افزار است. تاکنون پروژه‌هایی در زمینه عامل‌های هوشمند خودمختار، تحلیل بازارهای مالی و سیستم‌های رتبه‌بندی مبتنی بر یادگیری ماشین توسعه داده‌ام؛ با تمرکز بر ساخت راهکارهایی قابل‌اعتماد و قابل‌اندازه‌گیری.",
+      "در کنار فعالیت‌های فنی، به آموزش و انتقال دانش علاقه‌مندم. یک سال تجربه تدریس پایتون دارم که شامل تدریس خصوصی و برگزاری دوره کامل پایتون مقدماتی در مجموعه فن‌کد پارک علم و فناوری زاهدان، همراه با اجرای پروژه نهایی توسط فراگیران است. همچنین گواهینامه‌های پایتون و یادگیری ماشین را از دانشگاه علم و صنعت ایران دریافت کرده‌ام. در حال حاضر به‌صورت فریلنسری و ریموت فعالیت می‌کنم و در زمینه آموزش پایتون، توسعه پروژه‌های پایتون و پیاده‌سازی پروژه‌های یادگیری ماشین خدمات ارائه می‌دهم. هدف بلندمدتم راه‌اندازی کسب‌وکار مستقل در حوزه فناوری و دستیابی به فرصت‌های همکاری بین‌المللی با شرکت‌های پیشرو فناوری است.",
     expertise: "مهارت‌های تخصصی من",
     aboutHighlights: [
-      { label: "تمرکز اصلی", value: "هوش مصنوعی کاربردی و سیستم‌های هوشمند", number: "۰۱" },
-      { label: "روش کار", value: "پژوهش · آزمایش · مهندسی", number: "۰۲" },
-      { label: "هدف مهندسی", value: "راهکارهای قابل‌اعتماد و قابل‌اندازه‌گیری", number: "۰۳" },
+      { label: "تمرکز اصلی", value: "پایتون · یادگیری ماشین · هوش مصنوعی", number: "۰۱" },
+      { label: "روش فعالیت", value: "پژوهش · توسعه · آموزش", number: "۰۲" },
+      { label: "نحوه همکاری", value: "فریلنسری · ریموت", number: "۰۳" },
+    ],
+    aboutDetailsLabel: "تحصیلات و تجربه حرفه‌ای",
+    aboutDetails: [
+      { label: "تحصیلات دانشگاهی", value: "کارشناسی مهندسی کامپیوتر · دانشگاه آزاد اسلامی واحد زاهدان", number: "۰۱" },
+      { label: "گواهینامه‌ها", value: "برنامه‌نویسی پایتون و یادگیری ماشین · دانشگاه علم و صنعت ایران", number: "۰۲" },
+      { label: "آموزش هوش مصنوعی", value: "دوره پروژه‌محور هوش مصنوعی · پارک علم و فناوری زاهدان · ۱۴۰۳", number: "۰۳" },
+      { label: "تجربه تدریس", value: "تدریس خصوصی پایتون و برگزاری دوره کامل پایتون مقدماتی در فن‌کد، همراه با پروژه نهایی", number: "۰۴" },
     ],
     projectLabel: "منتخب پروژه‌های مهندسی",
     projectTitle: "پروژه‌ها و",
@@ -689,6 +703,23 @@ export default function PortfolioClient({
         <div className="about-highlights">
           {t.aboutHighlights.map((item) => (
             <article className="about-highlight" key={item.number}>
+              <div className="about-highlight-top">
+                <span>{item.number}</span>
+                <span className="about-highlight-line" />
+              </div>
+              <p>{item.label}</p>
+              <h3>{item.value}</h3>
+            </article>
+          ))}
+        </div>
+
+        <div className="about-details-heading">
+          <p className="eyebrow">{t.aboutDetailsLabel}</p>
+        </div>
+
+        <div className="about-highlights">
+          {t.aboutDetails.map((item) => (
+            <article className="about-highlight" key={`detail-${item.number}`}>
               <div className="about-highlight-top">
                 <span>{item.number}</span>
                 <span className="about-highlight-line" />
