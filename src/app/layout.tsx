@@ -24,21 +24,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app"
   ),
-
   title: {
     default: siteTitle,
     template: "%s | Mohammadreza Mirshekar",
   },
-
   description: siteDescription,
-
   applicationName: "Mohammadreza Mirshekar Portfolio",
-
   authors: [{ name: "Mohammadreza Mirshekar" }],
-
   creator: "Mohammadreza Mirshekar",
   publisher: "Mohammadreza Mirshekar",
-
   keywords: [
     "Mohammadreza Mirshekar",
     "محمدرضا میرشکار",
@@ -51,7 +45,6 @@ export const metadata: Metadata = {
     "AI Agents",
     "Python Developer",
   ],
-
   robots: {
     index: true,
     follow: true,
@@ -63,7 +56,6 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-
   openGraph: {
     title: siteTitle,
     description: siteDescription,
@@ -73,7 +65,6 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app",
   },
-
   twitter: {
     card: "summary_large_image",
     title: siteTitle,
@@ -83,15 +74,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: LayoutProps<"/">) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        {children}
-      </body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
