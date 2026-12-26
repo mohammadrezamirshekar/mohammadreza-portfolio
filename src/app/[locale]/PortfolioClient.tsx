@@ -583,19 +583,9 @@ export default function PortfolioClient({
           <p className="eyebrow">{t.hello}</p>
 
           <h1>
-            {isPersian ? (
-              <>
-                محمدرضا
-                <br />
-                <span>میرشکار</span>
-              </>
-            ) : (
-              <>
-                Mohammadreza
-                <br />
-                <span>Mirshekar</span>
-              </>
-            )}
+            Mohammadreza
+            <br />
+            <span>Mirshekar</span>
           </h1>
 
           <h2>
@@ -1118,6 +1108,16 @@ export default function PortfolioClient({
           <a className="contact-social-link" href="https://t.me/mhmmdrza_ml" target="_blank" rel="noopener noreferrer">
             <span className="contact-social-label">TELEGRAM</span>
             <strong>@mhmmdrza_ml</strong>
+            <span className="contact-social-arrow">↗</span>
+          </a>
+          <a className="contact-social-link" href="https://github.com/mohammadrezamirshekar" target="_blank" rel="noopener noreferrer">
+            <span className="contact-social-label">GITHUB</span>
+            <strong>mohammadrezamirshekar</strong>
+            <span className="contact-social-arrow">↗</span>
+          </a>
+          <a className="contact-social-link" href="https://www.linkedin.com/in/mohammadreza-mirshekar-7a4068324/" target="_blank" rel="noopener noreferrer">
+            <span className="contact-social-label">LINKEDIN</span>
+            <strong>Mohammadreza Mirshekar</strong>
             <span className="contact-social-arrow">↗</span>
           </a>
           <a className="contact-social-link contact-email-link" href="mailto:mamad.mirshekar3567@gmail.com">
