@@ -7,6 +7,8 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
+const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
+
 export function generateStaticParams() {
   return [{ locale: "fa" }, { locale: "en" }];
 }
@@ -33,7 +35,6 @@ export async function generateMetadata({
   return {
     title,
     description,
-
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -41,11 +42,10 @@ export async function generateMetadata({
         en: "/en",
       },
     },
-
     openGraph: {
       title,
       description,
-      url: `/${locale}`,
+      url: `${siteUrl}/${locale}`,
       type: "website",
       locale: isPersian ? "fa_IR" : "en_US",
     },
@@ -59,5 +59,47 @@ export default async function LocalizedPage({ params }: Props) {
     notFound();
   }
 
-  return <PortfolioClient initialLanguage={locale} />;
+  const isPersian = locale === "fa";
+
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": `${siteUrl}/#person`,
+    name: "Mohammadreza Mirshekar",
+    alternateName: "محمدرضا میرشکار",
+    url: siteUrl,
+    jobTitle: isPersian
+      ? "مهندس هوش مصنوعی"
+      : "AI Engineer",
+    description: isPersian
+      ? "مهندس هوش مصنوعی با تمرکز بر پایتون، یادگیری ماشین، یادگیری عمیق و عامل‌های هوشمند."
+      : "AI Engineer focused on Python, Machine Learning, Deep Learning, and AI Agents.",
+    knowsAbout: [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Learning",
+      "Python",
+      "AI Agents",
+      "Natural Language Processing",
+      "Software Engineering",
+    ],
+    sameAs: [
+      "https://www.instagram.com/mamareza.ai/",
+      "https://www.instagram.com/mhmmdrza.ml/",
+      "https://t.me/mhmmdrza_ml",
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(personSchema),
+        }}
+      />
+
+      <PortfolioClient initialLanguage={locale} />
+    </>
+  );
 }
