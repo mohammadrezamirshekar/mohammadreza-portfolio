@@ -583,9 +583,19 @@ export default function PortfolioClient({
           <p className="eyebrow">{t.hello}</p>
 
           <h1>
-            Mohammadreza
-            <br />
-            <span>Mirshekar</span>
+            {isPersian ? (
+              <>
+                محمدرضا
+                <br />
+                <span>میرشکار</span>
+              </>
+            ) : (
+              <>
+                Mohammadreza
+                <br />
+                <span>Mirshekar</span>
+              </>
+            )}
           </h1>
 
           <h2>
@@ -687,24 +697,6 @@ export default function PortfolioClient({
               <br />
               <span>{t.intelligence}</span>
             </h2>
-
-            <img
-              src="/profile.png"
-              alt={isPersian ? "عکس پرتره محمدرضا میرشکار" : "Portrait of Mohammadreza Mirshekar"}
-              loading="lazy"
-              decoding="async"
-              style={{
-                display: "block",
-                width: "min(100%, 300px)",
-                aspectRatio: "4 / 5",
-                objectFit: "cover",
-                objectPosition: "center 20%",
-                borderRadius: "22px",
-                border: "1px solid rgba(115, 170, 255, 0.24)",
-                boxShadow: "0 24px 70px rgba(0, 0, 0, 0.28)",
-                marginTop: "28px",
-              }}
-            />
           </div>
 
           <div className="about-text">
