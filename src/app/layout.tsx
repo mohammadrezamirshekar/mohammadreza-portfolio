@@ -17,17 +17,15 @@ const geistMono = Geist_Mono({
 
 const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
 
-const siteTitle =
-  "Mohammadreza Mirshekar | AI Engineer | محمدرضا میرشکار";
-
+const siteTitle = "محمدرضا میرشکار | مهندس هوش مصنوعی";
 const siteDescription =
-  "Mohammadreza Mirshekar (محمدرضا میرشکار), AI Engineer specializing in Artificial Intelligence, Machine Learning, Deep Learning, Python, AI Agents and intelligent software engineering. مهندس هوش مصنوعی و متخصص یادگیری ماشین و پایتون.";
+  "وب‌سایت رسمی محمدرضا میرشکار (Mohammadreza Mirshekar)، مهندس هوش مصنوعی فعال در زمینه برنامه‌نویسی پایتون، یادگیری ماشین، یادگیری عمیق و توسعه عامل‌های هوشمند. Official portfolio of Mohammadreza Mirshekar, AI Engineer.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | Mohammadreza Mirshekar",
+    template: "%s",
   },
   description: siteDescription,
   applicationName: "Mohammadreza Mirshekar Portfolio",
@@ -40,23 +38,24 @@ export const metadata: Metadata = {
   creator: "Mohammadreza Mirshekar",
   publisher: "Mohammadreza Mirshekar",
   keywords: [
-    "Mohammadreza Mirshekar",
     "محمدرضا میرشکار",
-    "Mohammadreza Mirshekar AI",
-    "AI Engineer",
+    "محمد رضا میرشکار",
+    "Mohammadreza Mirshekar",
     "مهندس هوش مصنوعی",
     "متخصص هوش مصنوعی",
-    "Artificial Intelligence",
-    "هوش مصنوعی",
-    "Machine Learning",
-    "یادگیری ماشین",
-    "Deep Learning",
-    "یادگیری عمیق",
-    "Python Developer",
     "برنامه نویس پایتون",
+    "یادگیری ماشین",
+    "یادگیری عمیق",
+    "هوش مصنوعی",
+    "عامل های هوشمند",
+    "علم داده",
+    "AI Engineer",
+    "Python Developer",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
     "AI Agents",
     "Data Science",
-    "علم داده",
     "Search Ranking",
     "LightGBM",
     "Next.js",
@@ -80,9 +79,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    siteName: "Mohammadreza Mirshekar Portfolio",
-    locale: "en_US",
-    alternateLocale: ["fa_IR"],
+    siteName: "Mohammadreza Mirshekar | محمدرضا میرشکار",
+    locale: "fa_IR",
+    alternateLocale: ["en_US"],
     type: "website",
     url: siteUrl,
   },
@@ -103,20 +102,22 @@ const personSchema = {
   "@type": "Person",
   "@id": `${siteUrl}/#person`,
   name: "Mohammadreza Mirshekar",
-  alternateName: [
-    "محمدرضا میرشکار",
-    "Mohammadreza Mirshekar",
-  ],
+  alternateName: ["محمدرضا میرشکار", "محمد رضا میرشکار"],
   url: siteUrl,
   jobTitle: "AI Engineer",
   description: siteDescription,
   knowsAbout: [
     "Artificial Intelligence",
+    "هوش مصنوعی",
     "Machine Learning",
+    "یادگیری ماشین",
     "Deep Learning",
+    "یادگیری عمیق",
     "Python",
+    "برنامه نویسی پایتون",
     "AI Agents",
     "Data Science",
+    "علم داده",
     "Search Ranking",
     "Software Engineering",
   ],
