@@ -32,9 +32,12 @@ export async function generateMetadata({
     ? "وب‌سایت رسمی محمدرضا میرشکار، مهندس هوش مصنوعی؛ متخصص پایتون، یادگیری ماشین، یادگیری عمیق و توسعه عامل‌های هوشمند."
     : "Official portfolio of Mohammadreza Mirshekar, AI Engineer focused on Python, Machine Learning, Deep Learning, and AI Agents.";
 
+  const imageUrl = `${siteUrl}/og-image.png`;
+
   return {
     title,
     description,
+
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -42,12 +45,29 @@ export async function generateMetadata({
         en: "/en",
       },
     },
+
     openGraph: {
       title,
       description,
       url: `${siteUrl}/${locale}`,
+      siteName: "Mohammadreza Mirshekar Portfolio",
       type: "website",
       locale: isPersian ? "fa_IR" : "en_US",
+      images: [
+        {
+          url: imageUrl,
+          width: 1648,
+          height: 912,
+          alt: "Mohammadreza Mirshekar - AI Engineer",
+        },
+      ],
+    },
+
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [imageUrl],
     },
   };
 }
@@ -68,9 +88,8 @@ export default async function LocalizedPage({ params }: Props) {
     name: "Mohammadreza Mirshekar",
     alternateName: "محمدرضا میرشکار",
     url: siteUrl,
-    jobTitle: isPersian
-      ? "مهندس هوش مصنوعی"
-      : "AI Engineer",
+    image: `${siteUrl}/og-image.png`,
+    jobTitle: isPersian ? "مهندس هوش مصنوعی" : "AI Engineer",
     description: isPersian
       ? "مهندس هوش مصنوعی با تمرکز بر پایتون، یادگیری ماشین، یادگیری عمیق و عامل‌های هوشمند."
       : "AI Engineer focused on Python, Machine Learning, Deep Learning, and AI Agents.",
