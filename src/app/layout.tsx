@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -33,7 +32,6 @@ export const metadata: Metadata = {
   },
 
   description: siteDescription,
-
   applicationName: "Mohammadreza Mirshekar Portfolio",
 
   authors: [
@@ -134,6 +132,7 @@ const personSchema = {
     "Software Engineering",
   ],
   sameAs: [
+    "https://github.com/mohammadrezamirshekar",
     "https://www.instagram.com/mamareza.ai/",
     "https://t.me/mhmmdrza_ml",
   ],
