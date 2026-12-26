@@ -1,4 +1,7 @@
+
 import type { MetadataRoute } from "next";
+
+const siteUrl = "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -6,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://mohammadreza-portfolio-kjdm.vercel.app/sitemap.xml",
+    sitemap: `${siteUrl}/sitemap.xml`,
   };
 }
