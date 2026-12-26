@@ -1,35 +1,97 @@
-PS D:\mohammadreza-portfolio> npm.cmd run build
 
-> mohammadreza-portfolio@0.1.0 build
-> next build
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
 
-▲ Next.js 16.5.3 (Turbopack)
-✓ Running next.config.ts took 40ms
-- Cache Components enabled
-- Partial Prefetching enabled
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+  display: "swap",
+});
 
-  Creating an optimized production build ...
-✓ Compiled successfully in 562ms
-  Running TypeScript ...
-  Finished TypeScript in 1370ms ...
-  Collecting page data using 7 workers ...
-✓ Collecting page data using 7 workers in 529ms
-  Generating static pages using 7 workers (0/8) ...
-  Generating static pages using 7 workers (2/8) 
-  Generating static pages using 7 workers (4/8) 
-  Generating static pages using 7 workers (6/8) 
-✓ Generating static pages using 7 workers (8/8) in 440ms
-  Finalizing page optimization ...
-✓ Finalizing page optimization in 29ms
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+  display: "swap",
+});
 
-Route (app)
-┌ ○ /
-├ ○ /_not-found
-├ ○ /icon.svg
-├ ○ /opengraph-image
-├ ○ /robots.txt
-└ ƒ /sitemap.xml
+const siteTitle = "Mohammadreza Mirshekar | AI Engineer";
 
+const siteDescription =
+  "Mohammadreza Mirshekar is an AI Engineer focused on Artificial Intelligence, Machine Learning, AI Agents, and intelligent software engineering. Explore his projects and technical work.";
 
-○  (Static)   prerendered as static content
-ƒ  (Dynamic)  server-rendered on demand
+export const metadata: Metadata = {
+  metadataBase: new URL(
+    "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app"
+  ),
+
+  title: {
+    default: siteTitle,
+    template: "%s | Mohammadreza Mirshekar",
+  },
+
+  description: siteDescription,
+
+  applicationName: "Mohammadreza Mirshekar Portfolio",
+
+  authors: [{ name: "Mohammadreza Mirshekar" }],
+
+  creator: "Mohammadreza Mirshekar",
+  publisher: "Mohammadreza Mirshekar",
+
+  keywords: [
+    "Mohammadreza Mirshekar",
+    "محمدرضا میرشکار",
+    "مهندس هوش مصنوعی",
+    "برنامه نویس پایتون",
+    "آموزش پایتون",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "AI Agents",
+    "Python Developer",
+  ],
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    siteName: "Mohammadreza Mirshekar Portfolio",
+    locale: "en_US",
+    alternateLocale: ["fa_IR"],
+    type: "website",
+    url: "https://mohammadreza-portfolio-kvc8wxhr7.vercel.app",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+  },
+};
+
+export default function RootLayout({
+  children,
+}: LayoutProps<"/">) {
+  return (
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">
+        {children}
+      </body>
+    </html>
+  );
+}
