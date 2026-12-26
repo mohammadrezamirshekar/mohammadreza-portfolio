@@ -1,99 +1,40 @@
+PS D:\mohammadreza-portfolio> npm.cmd run build
 
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+> mohammadreza-portfolio@0.1.0 build
+> next build
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-  display: "swap",
-});
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 190ms
+- Cache Components enabled
+- Partial Prefetching enabled
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
+  Creating an optimized production build ...
+✓ Compiled successfully in 1912ms
+  Running TypeScript ...
+  Finished TypeScript in 2.1s ...
+  Collecting page data using 7 workers ...
+✓ Collecting page data using 7 workers in 578ms
+  Generating static pages using 7 workers (0/11) ...
+  Generating static pages using 7 workers (2/11) 
+  Generating static pages using 7 workers (5/11) 
+  Generating static pages using 7 workers (8/11) 
+✓ Generating static pages using 7 workers (11/11) in 621ms
+  Finalizing page optimization ...
+✓ Finalizing page optimization in 27ms
 
-const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /[locale]
+│ ├ ◐ /[locale]
+│ ├ ○ /fa
+│ └ ○ /en
+├ ○ /icon.svg
+├ ○ /opengraph-image
+├ ○ /robots.txt
+└ ƒ /sitemap.xml
 
-const siteTitle = "Mohammadreza Mirshekar | AI Engineer";
 
-const siteDescription =
-  "Mohammadreza Mirshekar is an AI Engineer focused on Artificial Intelligence, Machine Learning, AI Agents, and intelligent software engineering. Explore his projects and technical work.";
-
-export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-
-  title: {
-    default: siteTitle,
-    template: "%s | Mohammadreza Mirshekar",
-  },
-
-  description: siteDescription,
-
-  applicationName: "Mohammadreza Mirshekar Portfolio",
-
-  authors: [{ name: "Mohammadreza Mirshekar" }],
-
-  creator: "Mohammadreza Mirshekar",
-  publisher: "Mohammadreza Mirshekar",
-
-  keywords: [
-    "Mohammadreza Mirshekar",
-    "محمدرضا میرشکار",
-    "مهندس هوش مصنوعی",
-    "برنامه نویس پایتون",
-    "آموزش پایتون",
-    "انجام پروژه پایتون",
-    "انجام پروژه هوش مصنوعی",
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Deep Learning",
-    "AI Agents",
-    "Python Developer",
-  ],
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
-
-  openGraph: {
-    title: siteTitle,
-    description: siteDescription,
-    siteName: "Mohammadreza Mirshekar Portfolio",
-    locale: "en_US",
-    alternateLocale: ["fa_IR"],
-    type: "website",
-    url: siteUrl,
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: siteTitle,
-    description: siteDescription,
-  },
-};
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
-    </html>
-  );
-}
+○  (Static)             prerendered as static content        
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
