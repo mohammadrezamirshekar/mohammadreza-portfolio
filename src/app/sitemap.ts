@@ -2,12 +2,21 @@ import type { MetadataRoute } from "next";
 
 const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
 
-export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
+export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date();
+
+  return [
+    {
+      url: `${siteUrl}/fa`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 1,
     },
-    sitemap: `${siteUrl}/sitemap.xml`,
-  };
+    {
+      url: `${siteUrl}/en`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+  ];
 }
