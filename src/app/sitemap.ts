@@ -1,4 +1,3 @@
-
 import type { MetadataRoute } from "next";
 
 const siteUrl = "https://mohammadreza-portfolio-iota.vercel.app";
@@ -12,24 +11,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "weekly",
       priority: 1,
-      alternates: {
-        languages: {
-          fa: `${siteUrl}/fa`,
-          en: `${siteUrl}/en`,
-        },
-      },
     },
     {
       url: `${siteUrl}/en`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.9,
-      alternates: {
-        languages: {
-          fa: `${siteUrl}/fa`,
-          en: `${siteUrl}/en`,
-        },
-      },
+      priority: 1,
     },
   ];
 }
