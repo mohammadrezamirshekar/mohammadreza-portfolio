@@ -62,9 +62,7 @@ export const metadata: Metadata = {
     "Software Engineering",
   ],
   category: "technology",
-  alternates: {
-    canonical: "/",
-  },
+  
   robots: {
     index: true,
     follow: true,
